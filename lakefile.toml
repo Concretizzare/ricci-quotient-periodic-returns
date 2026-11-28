@@ -1,0 +1,12 @@
+name = "taghavi"
+version = "1.0.0"
+defaultTargets = ["Taghavi"]
+
+[[require]]
+name = "DifferentialGeometry"
+git = "https://github.com/qinz1yang/differential-geometry.git"
+rev = "bafefb7ce5ce7e40417641d67e6e95727b7bba1f"
+
+[[lean_lib]]
+name = "Taghavi"
+roots = ["Taghavi", "Taghavi.Solution"]
